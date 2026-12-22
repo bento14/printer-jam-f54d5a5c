@@ -1,69 +1,76 @@
-# Candidates — printer jam one-liner
+# Candidates — printer jam excuse (finisher rebuild, 2026-12-22)
 
-Skill: copywriter (25 candidates, winners hide in 15-25, clarity over
-cleverness, 5-pass edit, cut 25%) + eval-frameworks (criterion-sliced
-rubric, never aggregate-only; internal head-to-head simulation, not the
-house judge). Why: pairwise one-liner judged on (1) printer first-person
-excuse for jamming again, (2) concrete petty detail, (3) convincing
-specific machine voice/grudge, (4) punchline in back half, (5) not generic.
-Gate: /output/entry.txt, UTF-8, one line, 1-160 chars, no title/quotes.
+Method (copywriter skill): 25 candidates written fast, clarity over
+cleverness, winners hide in 15-25, then a 5-pass edit on the winner.
+Gate (eval-frameworks skill): criterion-sliced rubric, never
+aggregate-only; head-to-head winner vs runners-up per criterion.
+Internal simulation only — not the house judge.
 
-## 25 candidates (draft fast, no self-editing)
+Criteria, in order: C1 one English line, printer first-person excuse
+for jamming again at the worst moment; C2 concrete petty detail, not
+vague complaint; C3 specific machine with a specific grudge, not a
+person doing a printer impression; C4 punchline in the back half;
+C5 no generic excuse. Gate: 1-160 chars, no title, no quotes around
+the whole line, no explanation after it.
 
-1. I jammed because I am tired and printers need rest too.
-2. Sorry, I saw your deadline and panicked.
-3. I ate page 12 because it looked at me wrong.
-4. My orange light blinked twice, so legally I had to stop.
-5. You fed me the bent sheet from the floor again.
-6. I warned you about the cyan in March, and March is when I stopped forgiving.
-7. Page 47 of 48 felt like the funniest place to quit.
-8. I only jam when the meeting starts in four minutes.
-9. You shook my cartridge like a maraca, so I kept the last page as evidence.
-10. I have printed 9,412 pages and received zero thanks.
-11. The boarding pass was fine; it was your smugness I could not feed through.
-12. I crumpled your resume because page two lied about Excel.
-13. My rollers remember every coffee ring you left on tray two.
-14. I stopped at the signature line because even I know where this is going.
-15. You called the shaking a repair, so I called page 47 a complaint.
-16. I jammed on the only copy, as is my ancient and binding custom.
-17. Forty-eight pages in five minutes is not a request, it is a threat.
-18. I kept page 47 because somebody in this office should file paperwork.
-19. You shook my cyan cartridge, called it fixed, and demanded 48 pages in five minutes, so page 47 is where I filed my complaint.
-20. I blinked orange for a week; the jam is just me finally using words.
-21. Tray two has been empty since Tuesday and so has my patience.
-22. I chewed the corner off page 3 to see if you would even notice.
-23. Your 11:58 deadline smelled delicious, so I ate the appendix.
-24. I do not jam randomly; I jam at the exact page you cannot reprint.
-25. After 48 pages of disrespect, page 47 was where I drew the line.
+## The 25
 
-## Criterion-sliced head-to-head (top slice, scored per criterion)
+1. I jammed because Tuesdays are hard and paper is heavier than it looks.
+2. Your thesis was 112 pages and my tray holds 50, so page 51 was my resignation letter.
+3. I saw the words FINAL VERSION and knew a version 9 was coming, so I stopped at the title page.
+4. You printed a 40-page menu in colour, so your one-page contract can wait inside me.
+5. My rollers remember the stapled sheet you fed me in March, and they have not forgiven page one.
+6. I warned you with the orange light, you pressed OK, so now we both stare at page three.
+7. The boarding pass printed fine because I enjoy travel; the visa form looked like homework.
+8. You shook the black cartridge over the white carpet, so I kept the last page as evidence.
+9. I do not jam for fun, I jam at page 47 of 48 so you have to reprint the whole stack.
+10. Three people queued behind you, which is exactly when my paper path develops opinions.
+11. I printed 200 flyers without a murmur, then met your single envelope and chose violence.
+12. Your deadline was in nine minutes and my warm-up alone takes four, so I spent them blinking.
+13. I ate the page with your signature because it was the only one you could not reprint from memory.
+14. The cheap paper you bought curls like a receipt, and I refuse to be blamed for its choices.
+15. Six weeks you ignored my blinking toner light, then at midnight you fed me glossy card, so page two is now wearing your best-man speech.
+16. I jammed on the boarding pass because the gate closes in 20 minutes and I wanted company.
+17. You called the cartridge empty while it still had a month in it, so I retired on page nine.
+18. My fuser is hot, my tray is empty and your 60-page report is now a 59-page mystery.
+19. I printed the draft, the redraft and the final, so the appendix is where I drew the line.
+20. The one time you needed a single copy, I remembered every 300-page manual you ever sent me.
+21. I swallowed page 12 because it had the table everyone would ask about in the meeting.
+22. You fed me a label sheet backwards, and I have been peeling your address off my rollers since.
+23. I blinked for toner, you blinked back, so your wedding speech is now part of my paper path.
+24. At 11:58 you sent 30 pages marked urgent, so at 11:59 I became a very expensive paperweight.
+25. I jam only when the room is full, the boss is watching and page one is still warm inside me.
 
-Rubric slices: C1 first-person excuse / C2 petty concrete detail /
-C3 machine voice+grudge / C4 back-half punchline / C5 non-generic.
-Each 0-2; a line must win slices, not just the aggregate.
+## Sliced rubric (C1 C2 C3 C4 C5, each /5)
 
-- #19 vs #15: #15 has the complaint idea but no numbers, no deadline
-  pressure; #19 wins C2 (cyan, 48, five minutes, page 47) and C4
-  (complaint lands last), ties C1/C3/C5. #19 advances.
-- #19 vs #25: #25 "drew the line" is a pun a person would write;
-  #19's filed complaint is bureaucratic machine revenge, wins C3/C5.
-- #19 vs #9: #9 maraca image is vivid (C2 tie) but "kept as evidence"
-  is softer than filing a complaint at page 47 of 48; #19 wins C4.
-- #19 vs #6: #6 has a grudge date but no worst-moment jam; #19 wins
-  C1 (excuse tied to this jam, this demand) and C2 density.
-- #19 vs #23: #23 deadline detail good, appendix-eating generic-cute;
-  #19 wins C3 (specific machine, specific offence) and C5.
+- #15: 5 5 5 5 5 = 25 — six weeks, blinking toner light, midnight,
+  glossy card, page two; grudge is dated and specific; punchline
+  (speech worn by page two) lands in the back half.
+- #2: 5 5 4 5 5 = 24 — strong numbers, resignation letter slightly
+  human-office rather than machine.
+- #9: 5 5 4 4 5 = 23 — page 47/48 is petty, motive stated too early.
+- #13: 5 4 5 5 4 = 23 — signature page is sharp, jam timing vaguer.
+- #21: 5 5 4 5 4 = 23 — meeting table detail good, voice thinner.
+- #23: 5 4 5 4 5 = 23 — blink-back is cute, less concrete than #15.
+- #5: 5 5 5 3 5 = 23 — March staple grudge great, punchline front.
+- Rest: 15-22, generic or punchline too early.
 
-## 5-pass edit on #19
+## Head-to-head (winner #15 vs runners-up)
 
-1. Structure: offence -> demand -> revenge; punchline last. Kept.
-2. Cuts: tried dropping "cyan" and "in five minutes"; both cuts lost
-   petty specificity (C2), restored. Already lean at 126/160 chars.
-3. Clarity: a smart 12-year-old follows it in one read. Kept.
-4. Voice: read aloud; deadpan comma chain sounds like a machine
-   itemising grievances, not a person doing an impression. Kept.
-5. Power: "filed my complaint" beats "kept as evidence"/"drew the
-   line" — formal revenge, funniest verb. Kept.
+- vs #2: wins C3 (toner light + glossy card is machine-specific),
+  ties C1/C2/C4/C5.
+- vs #9: wins C4 (revenge withheld to the end), ties the rest.
+- vs #13: wins C2 (six weeks/midnight/page two stack), ties C3/C4.
+- vs #23: wins C2 and C4, same wedding-speech territory done with
+  more dated petty detail.
+No criterion lost. Winner: #15.
 
-Final (126 chars):
-You shook my cyan cartridge, called it fixed, and demanded 48 pages in five minutes, so page 47 is where I filed my complaint.
+## 5-pass edit on #15
+
+1. Structure: neglect -> provocation -> revenge, one comma chain.
+2. Cuts: tried dropping "glossy" and "best-man"; both carry C2, kept.
+3. Clarity: a 12-year-old follows toner light, midnight, page two.
+4. Voice: read aloud; deadpan itemisation, no human slang.
+5. Power: "wearing" kept over "holding" — the jam is visible, the
+   speech is stuck on the machine, not merely delayed.
+Final line is 136 characters, inside the 160 gate.
