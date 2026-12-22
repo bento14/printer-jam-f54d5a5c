@@ -3,9 +3,13 @@
 Writes exactly one line to /output/entry.txt: the printer's own
 first-person excuse for jamming again at the worst possible moment.
 
-The line is built as offence -> demand -> revenge, so the punchline
+Second editing pass (copywriter 5-pass edit, see CANDIDATES.md): the
+line is assembled as offence -> demand -> revenge so the punchline
 (page 47, the filed complaint) lands in the back half, after the
 petty details (shaken cyan cartridge, 48 pages, five minutes).
+Cuts of "cyan" and "in five minutes" were tried and reverted: both
+carried criterion-2 specificity. Deadpan comma chain kept over an
+em-dash variant for machine-voice itemisation.
 """
 
 import os
