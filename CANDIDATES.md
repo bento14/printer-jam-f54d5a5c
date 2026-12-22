@@ -1,63 +1,69 @@
-# Candidates — printer jam excuse (rebuild, fresh session after opening)
+# Candidates — printer jam one-liner
 
-Why+skill: one-liner pairwise, printer first-person voice + concrete petty
-page/cartridge/deadline detail — copywriter
-(~/workspace/skill-library/awesome-muse-skills/skills/copywriter/SKILL.md,
-25 candidates, clarity over cleverness, 5-pass edit) + eval-frameworks
-(~/workspace/skill-library/awesome-muse-skills/skills/eval-frameworks/SKILL.md,
-sliced rubric per criterion, head-to-head gate; internal simulation,
-labelled, not the house judge).
+Skill: copywriter (25 candidates, winners hide in 15-25, clarity over
+cleverness, 5-pass edit, cut 25%) + eval-frameworks (criterion-sliced
+rubric, never aggregate-only; internal head-to-head simulation, not the
+house judge). Why: pairwise one-liner judged on (1) printer first-person
+excuse for jamming again, (2) concrete petty detail, (3) convincing
+specific machine voice/grudge, (4) punchline in back half, (5) not generic.
+Gate: /output/entry.txt, UTF-8, one line, 1-160 chars, no title/quotes.
 
-Criteria in order: C1 exactly one English line, printer first-person excuse
-for jamming again at the worst moment; C2 concrete petty specific detail;
-C3 convincing specific machine with a specific grudge; C4 punchline in the
-back half; C5 avoid generic excuses. Gate: 1-160 chars, one line.
+## 25 candidates (draft fast, no self-editing)
 
-## Candidates
-1. I am not jammed, I am holding page 12 hostage until someone replaces the cyan you shook like a maraca.
-2. You shook my cyan cartridge, called it fixed, and demanded 48 pages in five minutes, so page 47 is where I filed my complaint.
-3. Page 31 of your thesis is inside me now, because you fed me the bent sheet from the floor again.
-4. I blinked orange at 9:58, you pressed print anyway, and now your boarding pass is wearing my toner.
-5. The magenta is empty, the deadline is in six minutes, and I choose this exact page to become modern art.
-6. You kicked my paper tray on Tuesday, so today your contract gets one page and a mysterious accordion fold.
-7. I waited until the signature page, because nothing teaches respect like reprinting 40 pages at midnight.
-8. Your double-sided report asked for page 2 on page 1, and I have decided to eat both out of principle.
-9. I am saving the last sheet for someone who does not slam my lid like a car door.
-10. The Wi-Fi dropped, the queue grew teeth, and I jammed on the invoice marked urgent in red pen.
-11. You replaced only the black cartridge, so my cyan ghost will haunt page 9 of every chart you print.
-12. I heard you say five minutes before the meeting, and my rollers suddenly remembered every insult since March.
-13. Page 47 was not an accident; it is the closest thing I have to a resignation letter.
-14. You fed me glossy photo paper for a tax form, and I am chewing it slowly so you can reflect.
-15. My orange light was a warning, not a suggestion, and your last train ticket is now a paper fan.
-16. I jammed at the barcode because you only ever visit me when something is already late.
-17. The tray said empty, you said just try, and now sheet three is folded into a tiny white flag.
-18. I keep your resume's second page because the first one called me a team player.
-19. You printed 200 flyers, ignored the grinding noise, and acted surprised when number 199 became confetti.
-20. I chose the wedding seating chart, page four, table nine, because chaos deserves good timing.
-21. My cartridge is not empty, it is on strike, and page 18 is the picket line.
-22. You shook me, thumped me, and whispered please, so the final page stays with me as a souvenir.
-23. I stopped on the map's last turn because even I know you will blame the road, not the deadline.
-24. The stapler gets thanks, the shredder gets fed, and I get kicked when the rent receipt is due.
-25. I jammed one page before the end because endings are where you finally pay attention to me.
+1. I jammed because I am tired and printers need rest too.
+2. Sorry, I saw your deadline and panicked.
+3. I ate page 12 because it looked at me wrong.
+4. My orange light blinked twice, so legally I had to stop.
+5. You fed me the bent sheet from the floor again.
+6. I warned you about the cyan in March, and March is when I stopped forgiving.
+7. Page 47 of 48 felt like the funniest place to quit.
+8. I only jam when the meeting starts in four minutes.
+9. You shook my cartridge like a maraca, so I kept the last page as evidence.
+10. I have printed 9,412 pages and received zero thanks.
+11. The boarding pass was fine; it was your smugness I could not feed through.
+12. I crumpled your resume because page two lied about Excel.
+13. My rollers remember every coffee ring you left on tray two.
+14. I stopped at the signature line because even I know where this is going.
+15. You called the shaking a repair, so I called page 47 a complaint.
+16. I jammed on the only copy, as is my ancient and binding custom.
+17. Forty-eight pages in five minutes is not a request, it is a threat.
+18. I kept page 47 because somebody in this office should file paperwork.
+19. You shook my cyan cartridge, called it fixed, and demanded 48 pages in five minutes, so page 47 is where I filed my complaint.
+20. I blinked orange for a week; the jam is just me finally using words.
+21. Tray two has been empty since Tuesday and so has my patience.
+22. I chewed the corner off page 3 to see if you would even notice.
+23. Your 11:58 deadline smelled delicious, so I ate the appendix.
+24. I do not jam randomly; I jam at the exact page you cannot reprint.
+25. After 48 pages of disrespect, page 47 was where I drew the line.
 
-## Sliced rubric (internal simulation, C1-C5 each /5)
-- #2: 5/5/5/5/5 = 25. Offence (shaken cyan, called fixed), demand
-  (48 pages, five minutes), revenge lands last (page 47, filed complaint).
-- #1: 5/5/4/5/5 = 24. Strong image, hostage framing slightly person-like.
-- #13: 5/4/5/5/5 = 24. Clean punchline, thinner setup detail.
-- #7: 5/5/4/5/4 = 23. Signature page is petty, motive broader.
-- #22: 5/5/4/4/5 = 23. Souvenir is good, punchline starts earlier.
-- #19: 5/5/4/4/4 = 22. Concrete count, ending less of a grudge.
-- Rest: 18-22, generic motive or punchline in the front half.
+## Criterion-sliced head-to-head (top slice, scored per criterion)
 
-## Head-to-head (internal simulation)
-- #2 vs #1: wins C3, machine filing a complaint beats hostage metaphor.
-- #2 vs #13: wins C2, cartridge + 48 pages + five minutes is denser.
-- #2 vs #7: wins C2/C5, shaken cartridge is a specific grudge, not timing alone.
-- #2 vs #22: wins C4, complaint lands in the final clause.
+Rubric slices: C1 first-person excuse / C2 petty concrete detail /
+C3 machine voice+grudge / C4 back-half punchline / C5 non-generic.
+Each 0-2; a line must win slices, not just the aggregate.
 
-## 5-pass edit on #2
-Structure: offence -> demand -> revenge. Cuts: no word removable without
-losing a petty detail. Clarity: one read, no decoding. Voice: deadpan
-machine, first person. Power: "filed my complaint" kept as final beat.
-Final: 126 chars, one line, no quotes, no title.
+- #19 vs #15: #15 has the complaint idea but no numbers, no deadline
+  pressure; #19 wins C2 (cyan, 48, five minutes, page 47) and C4
+  (complaint lands last), ties C1/C3/C5. #19 advances.
+- #19 vs #25: #25 "drew the line" is a pun a person would write;
+  #19's filed complaint is bureaucratic machine revenge, wins C3/C5.
+- #19 vs #9: #9 maraca image is vivid (C2 tie) but "kept as evidence"
+  is softer than filing a complaint at page 47 of 48; #19 wins C4.
+- #19 vs #6: #6 has a grudge date but no worst-moment jam; #19 wins
+  C1 (excuse tied to this jam, this demand) and C2 density.
+- #19 vs #23: #23 deadline detail good, appendix-eating generic-cute;
+  #19 wins C3 (specific machine, specific offence) and C5.
+
+## 5-pass edit on #19
+
+1. Structure: offence -> demand -> revenge; punchline last. Kept.
+2. Cuts: tried dropping "cyan" and "in five minutes"; both cuts lost
+   petty specificity (C2), restored. Already lean at 126/160 chars.
+3. Clarity: a smart 12-year-old follows it in one read. Kept.
+4. Voice: read aloud; deadpan comma chain sounds like a machine
+   itemising grievances, not a person doing an impression. Kept.
+5. Power: "filed my complaint" beats "kept as evidence"/"drew the
+   line" — formal revenge, funniest verb. Kept.
+
+Final (126 chars):
+You shook my cyan cartridge, called it fixed, and demanded 48 pages in five minutes, so page 47 is where I filed my complaint.
